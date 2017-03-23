@@ -5,6 +5,13 @@ Welcome to the hspf wiki!
 * Many are easy fixes, adding decimal points to function calls that require a float not integer
 Ex:
 <pre>
+Error: ‘a2’ argument of ‘max’ intrinsic at (1) must be REAL(4)
+randomeffect.f:98:68:
+
+                 DailyIndEff(j,nb,nBmp) = min(DailyIndEff(j,nb,nBmp),1)
+</pre>
+Is fixed by:
+<pre>
 diff --git a/etm/make_binary_transfer_coeffs/randomeffect.f b/etm/make_binary_transfer_coeffs/randomeffect.f
 index 2556bb4..58ebe7c 100755
 --- a/etm/make_binary_transfer_coeffs/randomeffect.f
