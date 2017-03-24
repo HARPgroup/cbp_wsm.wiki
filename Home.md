@@ -3,7 +3,7 @@ Welcome to the hspf wiki!
 ## Ubuntu
 * Initial compile log with lotsa errors [compile_all.log.1](compile_all.log.1)
 * A useful way to compile is to use "nohup" which captures a log of the compile messages for tracking errors.
-** nohup ./compile_all.csh &
+* * nohup ./compile_all.csh &
 * Many are easy fixes, adding decimal points to function calls that require a float not integer
 Ex:
 <pre>
