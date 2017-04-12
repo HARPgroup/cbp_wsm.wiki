@@ -1,10 +1,13 @@
 Welcome to the hspf wiki!
+# General Notes
+* Directives in the cbp_wsm archives call for "f77" and "g77" but these are actually symbollically linked to gfortran in both Ubuntu (at least 16+) and RedHat/CentOS (at least 6+).  Thus, the code is actually updated to modern fortran.  A handful of the errors that are encountered below are newly deprecated syntaxes that need to be brought up to date.
 # Using compile_all.csh
 ## Ubuntu
 * Initial compile log with lotsa errors [compile_all.log.1](compile_all.log.1)
 * A useful way to compile is to use "nohup" which captures a log of the compile messages for tracking errors.
 * * nohup ./compile_all.csh &
 * Many are easy fixes, adding decimal points to function calls that require a float not integer
+* There were two static libraries getadep.a and sumout.a that were shped as binaries and needed local compiling (and removal).  Info on general properties of static libs in Fortran: https://docs.oracle.com/cd/E19205-01/819-5262/aeudm/index.html
 Ex:
 <pre>
 Error: ‘a2’ argument of ‘max’ intrinsic at (1) must be REAL(4)
