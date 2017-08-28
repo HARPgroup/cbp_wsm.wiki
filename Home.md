@@ -2,6 +2,15 @@ Welcome to the hspf wiki!
 # General Notes
 * Directives in the cbp_wsm archives call for "f77" and "g77" but these are actually symbollically linked to gfortran in both Ubuntu (at least 16+) and RedHat/CentOS (at least 6+).  Thus, the code is actually updated to modern fortran.  A handful of the errors that are encountered below are newly deprecated syntaxes that need to be brought up to date.
 # Using compile_all.csh
+## Tons of Output?! Use nohup
+The model code takes a long time to compile, and has a ton of output that is NOT a problem, which sometimes makes it hard to find the source of the problems when an error finally occurs.  One solution is to employ nohup to run the compile, since that will:
+* Prevent a crashed compile due to your terminal timing out in the middle
+* Send output of the compile session to a text file (of your choice or nohup.out by default) so you can search it for errors after the fact
+Below is the syntax to compile with nohup and follow the progress of the compile by using tail.
+`./compile_all.csh > compile_attempt_number_5.out 2>&1&`
+`tail -f compile_attempt_number_5.out`
+
+
 ## Ubuntu
 * Initial compile log with lotsa errors [compile_all.log.1](compile_all.log.1)
 * A useful way to compile is to use "nohup" which captures a log of the compile messages for tracking errors.
