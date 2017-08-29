@@ -9,6 +9,7 @@ The model code takes a long time to compile, and has a ton of output that is NOT
 Below is the syntax to compile with nohup and follow the progress of the compile by using tail.
 
 `nohup ./compile_all.csh > compile_attempt_number_5.out 2>&1&`
+
 `tail -f compile_attempt_number_5.out`
 
 
