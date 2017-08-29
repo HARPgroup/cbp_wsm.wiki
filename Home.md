@@ -7,7 +7,8 @@ The model code takes a long time to compile, and has a ton of output that is NOT
 * Prevent a crashed compile due to your terminal timing out in the middle
 * Send output of the compile session to a text file (of your choice or nohup.out by default) so you can search it for errors after the fact
 Below is the syntax to compile with nohup and follow the progress of the compile by using tail.
-`./compile_all.csh > compile_attempt_number_5.out 2>&1&`
+
+`nohup ./compile_all.csh > compile_attempt_number_5.out 2>&1&`
 `tail -f compile_attempt_number_5.out`
 
 
