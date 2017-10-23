@@ -46,10 +46,11 @@ index 2556bb4..58ebe7c 100755
 # Compilers for hspf
 ## RHEL
 * CBP is using AWS version of Red Hat Enterprise Linux Server release 5.11 (Tikanga) 
-** Supposed to be runnign flawlessly, with f77
+** Supposed to be running flawlessly, with f77
 ## Ubuntu
 ### 16.04
 <pre>
+apt-get install csh
 apt install gcc
 # replaces yum gcc-c++
 apt install build-essential
