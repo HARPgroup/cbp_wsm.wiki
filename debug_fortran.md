@@ -1,6 +1,9 @@
 *Break out of a csh compile script*
 ```
 
+exit
+```
+
 *Redirect Error to Log file*
 
 ```
