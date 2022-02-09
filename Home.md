@@ -1,6 +1,8 @@
 Welcome to the hspf wiki!
 # General Notes
 * [Debug Fortran & Make tips](debug_fortran)
+* HSPF Manuals
+  * [Version 12](https://www.casqa.org/sites/default/files/hspf-12.pdf)
 * Directives in the cbp_wsm archives call for "f77" and "g77" but these are actually symbollically linked to gfortran in both Ubuntu (at least 16+) and RedHat/CentOS (at least 6+).  Thus, the code is actually updated to modern fortran.  A handful of the errors that are encountered below are newly deprecated syntaxes that need to be brought up to date.
 # Using compile_all.csh
 ## Tons of Output?! Use nohup
